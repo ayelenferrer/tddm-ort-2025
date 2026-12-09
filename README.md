@@ -1,64 +1,35 @@
-# 📱 Goalify
+<h1 align="center">Goalify</h1>
 
-Aplicación móvil para el **seguimiento y evaluación de objetivos personales**, desarrollada como parte del **obligatorio de Taller de Desarrollo para Dispositivos Móviles** en la Facultad de Ingeniería – ORT Uruguay.
+<p align="center">
+  Aplicación móvil para registrar y evaluar objetivos personales, hecha con Ionic.
+</p>
 
----
+<p align="center">
+  <img src="capturas/captura-menu.png" width="200" alt="Menú principal">
+  <img src="capturas/captura-evaluaciones.png" width="200" alt="Listado de evaluaciones">
+  <img src="capturas/captura-estadisticas.png" width="200" alt="Estadísticas">
+  <img src="capturas/captura-mapa.png" width="200" alt="Mapa de usuarios">
+</p>
 
-## 🎯 Descripción
+## Funcionalidades
 
-**Goalify** es un prototipo de aplicación en **Ionic (JavaScript puro)** que permite a los usuarios **registrar, visualizar y analizar autoevaluaciones diarias** de sus objetivos.
+- **Cuenta:** registro con país de residencia e inicio de sesión
+- **Evaluaciones:** calificación de objetivos entre -5 y 5, con fecha
+- **Historial:** filtro por última semana, último mes o todo, y eliminación
+- **Estadísticas:** puntaje promedio global y del día
+- **Mapa:** cantidad de usuarios por país
 
-La persistencia de datos se realiza a través de una **API REST externa** provista por el equipo docente, con validación y control de errores del lado del cliente.
+## Tecnologías
 
-La aplicación fue diseñada para **dispositivos Android**, generando un **APK instalable**.
+<kbd>Ionic</kbd> <kbd>JavaScript</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>Leaflet</kbd> <kbd>API REST</kbd>
 
----
+## Cómo probarla
 
-## 🚀 Funcionalidades
+- **En Android:** instalar [app-debug.apk](app-debug.apk).
+- **En el navegador:** clonar el repositorio, abrir `www/index.html` y activar la vista de celular.
 
-### 🔐 Registro e inicio de sesión
-- Creación de usuario con país de residencia.  
-- Token de sesión persistente en `localStorage`.  
-- Cierre de sesión seguro.  
+Los datos se guardan en una API REST provista por la cátedra.
 
-### 📝 Gestión de autoevaluaciones
-- Registro de evaluaciones con:  
-  - Objetivo asociado (con ícono/emoji).  
-  - Calificación entre **-5 y 5**.  
-  - Fecha (hasta el día actual).  
-- Eliminación de evaluaciones.  
-- Listado completo con filtros:  
-  - Última semana.  
-  - Último mes.  
-  - Histórico.  
+## Sobre el proyecto
 
-### 📊 Informes de rendimiento
-- **Puntaje global promedio** (todas las evaluaciones).  
-- **Puntaje diario promedio** (evaluaciones del día actual).  
-
-### 🌍 Mapa interactivo
-- 10 países con usuarios registrados.  
-- Markers con tooltips que muestran la cantidad de usuarios por país.  
-
----
-
-## ⚙️ Requisitos técnicos
-
-- **Framework:** Ionic (JavaScript puro, sin Angular/React/Vue).  
-- **Plataforma destino:** Android (APK instalable).  
-- **Almacenamiento local:** `localStorage`.  
-- **Persistencia remota:** API REST docente.  
-- **Validación:** manejo completo de errores y control de datos desde el cliente.  
-
----
-
-## 📦 Entrega del proyecto
-
-- Código fuente completo.  
-- APK generado e instalable.  
-
----
-
-## 📝 Notas
-
-- La API REST utilizada no realiza validaciones; todo el control se implementa desde el lado del cliente.  
+Proyecto académico de la materia Taller de Desarrollo para Dispositivos Móviles, Universidad ORT Uruguay.
